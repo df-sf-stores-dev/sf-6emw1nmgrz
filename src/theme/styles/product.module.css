@@ -227,7 +227,6 @@
   max-width: 60ch;
   margin: 10px 0 0;
   color: var(--ink-soft);
-  overflow-wrap: anywhere;
 }
 
 .specs {
@@ -252,7 +251,6 @@
 .faq dd {
   margin: 0;
   color: var(--ink-soft);
-  overflow-wrap: anywhere;
 }
 
 .related {
@@ -290,13 +288,11 @@
 
 .buy {
   display: flex;
-  align-self: stretch;
   flex-wrap: wrap;
   gap: 10px;
 }
 
-.buy > button,
-.buy > a {
+.buy > button {
   flex: 1 1 180px;
 }
 
@@ -350,4 +346,9 @@
   margin: 0;
   color: var(--ink-soft);
   font-size: 14px;
+}
+
+.viewCart {
+  color: var(--ink);
+  font-weight: 600;
 }

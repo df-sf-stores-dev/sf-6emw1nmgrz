@@ -5,11 +5,9 @@
   "card": {
     "from": "From",
     "soldOut": "Sold out",
-    "noPicture": "No picture yet",
-    "view": "View details"
+    "noPicture": "No picture yet"
   },
   "listing": {
-    "heading": "Products",
     "showing": "{count, plural, one {Showing # product} other {Showing # products}}",
     "filters": "Filters",
     "filtersShown": "Hide filters",
@@ -73,7 +71,7 @@
     "buyNow": "Buy now",
     "added": "Added to your cart.",
     "addFailed": "We couldn't add that. Try again.",
-    "goToCart": "Go to cart",
+    "viewCart": "View cart",
     "download": "A download: {times, plural, one {# download} other {# downloads}} within {days, plural, one {# day} other {# days}} of paying.",
     "downloadPlain": "A download, ready once you've paid.",
     "service": "A service: we'll be in touch to arrange it.",
@@ -220,16 +218,6 @@
     "giftOn": "We email the gift card to {name} on {date}, and send you a copy.",
     "giftNow": "We've emailed the gift card to {name}, and sent you a copy."
   },
-  "orders": {
-    "title": "Orders",
-    "loading": "Loading your orders…",
-    "failed": "We couldn't load your orders",
-    "empty": "No orders yet",
-    "emptyLead": "When you place an order, it shows here.",
-    "items": "{count, plural, one {# item} other {# items}}",
-    "loadMore": "Load more",
-    "loadMoreFailed": "We couldn't load more orders. Try again."
-  },
   "account": {
     "preview": "Signing in works on the live shop. On this preview you check out as a guest.",
     "how": "How to sign in",
@@ -273,7 +261,6 @@
     "newAddress": "New address",
     "addAddress": "Add an address",
     "saveAddress": "Save address",
-    "cancel": "Cancel",
-    "noPassword": "This shop signs you in with a code sent to your mobile number, so there is no password to reset."
+    "cancel": "Cancel"
   }
 }
